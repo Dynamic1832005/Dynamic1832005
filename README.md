@@ -33,3 +33,13 @@ I'm a Fourth-Year Computer Science student at the University of Computer Studies
 ---
 
 ⭐ Thank you for visiting my profile!
+
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=Dynamic1832005&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Statistics" />
+
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Dynamic1832005&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages" />
+</p>
+
