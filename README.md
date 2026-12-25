@@ -4,11 +4,11 @@
 
 Welcome to my GitHub profile!
 
-I'm a Fourth-Year Computer Science student at the University of Computer Studies, Monywa (UCS Monywa). I am passionate about software development, problem-solving, and learning modern technologies.
+I'm a Computer Science student at the University of Computer Studies, Monywa (UCS Monywa). I am passionate about software development, problem-solving, and learning modern technologies.
 
 ### 🎓 About Me
 
-- 🎓 Fourth-Year Computer Science Student at UCS Monywa
+- 🎓 Computer Science Student at UCS Monywa
 - 💻 Interested in Software Engineering and Web Development
 - 🌱 Currently improving my programming skills
 - 🚀 Building practical software projects
